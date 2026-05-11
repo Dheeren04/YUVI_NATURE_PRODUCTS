@@ -1,0 +1,17 @@
+{
+  "name": "yuvinature-products",
+  "version": "1.0.0",
+  "description": "Yuvi Nature Products - Eco-Friendly Arecanut Leaf Plates",
+  "main": "api/enquiry.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.9"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "license": "ISC"
+}
